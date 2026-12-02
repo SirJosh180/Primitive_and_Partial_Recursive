@@ -1,0 +1,399 @@
+{
+ "name": "bat_family_BatangasCity_Mon_8h",
+ "nodes": [
+  {
+   "k": 0,
+   "poi": "Batangas Passenger Terminal"
+  },
+  {
+   "k": 1,
+   "poi": "Minor Basilica of Saint Martin de Tours",
+   "osm": "w282037841",
+   "cat": "religious",
+   "profit": 30,
+   "service": 40,
+   "open": 420,
+   "close_start": 1100
+  },
+  {
+   "k": 2,
+   "poi": "Don Gregorio Agoncillo Mansion",
+   "osm": "w457846121",
+   "cat": "heritage",
+   "profit": 30,
+   "service": 60,
+   "open": 480,
+   "close_start": 960
+  },
+  {
+   "k": 3,
+   "poi": "Archdiocesan Shrine of Our Lady of Caysasay",
+   "osm": "w282037840",
+   "cat": "religious",
+   "profit": 30,
+   "service": 40,
+   "open": 420,
+   "close_start": 1100
+  },
+  {
+   "k": 4,
+   "poi": "Escuela Pia",
+   "osm": "n5093511133",
+   "cat": "heritage",
+   "profit": 30,
+   "service": 25,
+   "open": 480,
+   "close_start": 995
+  },
+  {
+   "k": 5,
+   "poi": "Lipa Cathedral",
+   "osm": "w249138738",
+   "cat": "religious",
+   "profit": 30,
+   "service": 40,
+   "open": 420,
+   "close_start": 1100
+  },
+  {
+   "k": 6,
+   "poi": "Malvar Shrine Museum",
+   "osm": "w202574407",
+   "cat": "heritage",
+   "profit": 30,
+   "service": 60,
+   "open": 480,
+   "close_start": 960
+  },
+  {
+   "k": 7,
+   "poi": "Padre Pio Shrine",
+   "osm": "r4065077",
+   "cat": "religious",
+   "profit": 30,
+   "service": 40,
+   "open": 420,
+   "close_start": 1100
+  },
+  {
+   "k": 8,
+   "poi": "Basilica de la Inmaculada Concepcion",
+   "osm": "w156321017",
+   "cat": "religious",
+   "profit": 30,
+   "service": 40,
+   "open": 420,
+   "close_start": 1100
+  },
+  {
+   "k": 9,
+   "poi": "Museo ng Batangas",
+   "osm": "w462913825",
+   "cat": "heritage",
+   "profit": 21,
+   "service": 60,
+   "open": 480,
+   "close_start": 960
+  },
+  {
+   "k": 10,
+   "poi": "Residencia Acosta-Pastor",
+   "osm": "w938217231",
+   "cat": "heritage",
+   "profit": 21,
+   "service": 60,
+   "open": 480,
+   "close_start": 960
+  },
+  {
+   "k": 11,
+   "poi": "Museo ng Tanauan",
+   "osm": "w1515986708",
+   "cat": "heritage",
+   "profit": 21,
+   "service": 60,
+   "open": 480,
+   "close_start": 960
+  },
+  {
+   "k": 12,
+   "poi": "Apolonio Marasigan Heritage House",
+   "osm": "w542686945",
+   "cat": "heritage",
+   "profit": 21,
+   "service": 60,
+   "open": 480,
+   "close_start": 960
+  },
+  {
+   "k": 13,
+   "poi": "Mariano Martinez Ancestral House",
+   "osm": "w453902909",
+   "cat": "heritage",
+   "profit": 21,
+   "service": 45,
+   "open": 480,
+   "close_start": 975
+  },
+  {
+   "k": 14,
+   "poi": "Museo de San Jose",
+   "osm": "w1236234391",
+   "cat": "heritage",
+   "profit": 21,
+   "service": 60,
+   "open": 480,
+   "close_start": 960
+  },
+  {
+   "k": 15,
+   "poi": "Nasugbu Landing Monument",
+   "osm": "r20805596",
+   "cat": "heritage",
+   "profit": 30,
+   "service": 25,
+   "open": 480,
+   "close_start": 995
+  },
+  {
+   "k": 16,
+   "poi": "Old Taal Church Ruins",
+   "osm": "n4068201656",
+   "cat": "heritage",
+   "profit": 21,
+   "service": 30,
+   "open": 480,
+   "close_start": 990
+  },
+  {
+   "k": 17,
+   "poi": "Cape Santiago Lighthouse",
+   "osm": "n311481583",
+   "cat": "nature",
+   "profit": 40,
+   "service": 45,
+   "open": 420,
+   "close_start": 1035
+  },
+  {
+   "k": 18,
+   "poi": "Burot Beach",
+   "osm": "w223391420",
+   "cat": "beach",
+   "profit": 56,
+   "service": 120,
+   "open": 420,
+   "close_start": 960
+  },
+  {
+   "k": 19,
+   "poi": "Malabrigo Lighthouse",
+   "osm": "n2279145540",
+   "cat": "nature",
+   "profit": 40,
+   "service": 45,
+   "open": 420,
+   "close_start": 1035
+  },
+  {
+   "k": 20,
+   "poi": "Malagundi Beach",
+   "osm": "w1230096304",
+   "cat": "beach",
+   "profit": 56,
+   "service": 120,
+   "open": 420,
+   "close_start": 960
+  },
+  {
+   "k": 21,
+   "poi": "Blue Lagoon",
+   "osm": "n13810383560",
+   "cat": "beach",
+   "profit": 56,
+   "service": 125.2,
+   "open": 420,
+   "close_start": 955
+  },
+  {
+   "k": 22,
+   "poi": "Anilao beach",
+   "osm": "w485761431",
+   "cat": "beach",
+   "profit": 56,
+   "service": 123.4,
+   "open": 420,
+   "close_start": 957
+  },
+  {
+   "k": 23,
+   "poi": "Mabini Lighthouse",
+   "osm": "n12000186655",
+   "cat": "nature",
+   "profit": 40,
+   "service": 45,
+   "open": 420,
+   "close_start": 1035
+  },
+  {
+   "k": 24,
+   "poi": "Batulao",
+   "osm": "n4622804789",
+   "cat": "nature",
+   "profit": 28,
+   "service": 40,
+   "open": 420,
+   "close_start": 1040
+  },
+  {
+   "k": 25,
+   "poi": "Calijon Waterfall",
+   "osm": "n708416265",
+   "cat": "nature",
+   "profit": 28,
+   "service": 90,
+   "open": 420,
+   "close_start": 990
+  },
+  {
+   "k": 26,
+   "poi": "Viewpoint Taal Lake",
+   "osm": "n687167856",
+   "cat": "nature",
+   "profit": 28,
+   "service": 40,
+   "open": 420,
+   "close_start": 1040
+  },
+  {
+   "k": 27,
+   "poi": "Sunset Beach",
+   "osm": "w248621675",
+   "cat": "beach",
+   "profit": 56,
+   "service": 123.2,
+   "open": 420,
+   "close_start": 957
+  },
+  {
+   "k": 28,
+   "poi": "White Beach",
+   "osm": "w307111567",
+   "cat": "beach",
+   "profit": 56,
+   "service": 126.1,
+   "open": 420,
+   "close_start": 954
+  },
+  {
+   "k": 29,
+   "poi": "Pico de Loro Beach",
+   "osm": "w266783960",
+   "cat": "beach",
+   "profit": 56,
+   "service": 126.4,
+   "open": 420,
+   "close_start": 954
+  },
+  {
+   "k": 30,
+   "poi": "Hamilo Nature Park",
+   "osm": "n5537244298",
+   "cat": "leisure",
+   "profit": 70,
+   "service": 155.4,
+   "open": 540,
+   "close_start": 925
+  },
+  {
+   "k": 31,
+   "poi": "Nasugbu Lighthouse",
+   "osm": "n4817591912",
+   "cat": "nature",
+   "profit": 28,
+   "service": 45,
+   "open": 420,
+   "close_start": 1035
+  },
+  {
+   "k": 32,
+   "poi": "Lobo Nagpatong Peak",
+   "osm": "n2594683575",
+   "cat": "nature",
+   "profit": 28,
+   "service": 110.2,
+   "open": 420,
+   "close_start": 970
+  },
+  {
+   "k": 33,
+   "poi": "Jaybanga Rice Terraces",
+   "osm": "n8936953917",
+   "cat": "nature",
+   "profit": 28,
+   "service": 65.5,
+   "open": 420,
+   "close_start": 1014
+  },
+  {
+   "k": 34,
+   "poi": "Dilang Bato Viewpoint",
+   "osm": "n3965187901",
+   "cat": "nature",
+   "profit": 28,
+   "service": 88.1,
+   "open": 420,
+   "close_start": 992
+  },
+  {
+   "k": 35,
+   "poi": "Binukbok Viewpoint",
+   "osm": "n5271699021",
+   "cat": "nature",
+   "profit": 28,
+   "service": 54.8,
+   "open": 420,
+   "close_start": 1025
+  },
+  {
+   "k": 36,
+   "poi": "SM Storyland",
+   "osm": "w1169931258",
+   "cat": "leisure",
+   "profit": 70,
+   "service": 150,
+   "open": 540,
+   "close_start": 930
+  },
+  {
+   "k": 37,
+   "poi": "Camp Pulong Gubat Wavepool Resort",
+   "osm": "n4883407121",
+   "cat": "leisure",
+   "profit": 70,
+   "service": 150,
+   "open": 540,
+   "close_start": 930
+  },
+  {
+   "k": 38,
+   "poi": "Marian Orchard",
+   "osm": "w462353429",
+   "cat": "religious",
+   "profit": 21,
+   "service": 40,
+   "open": 420,
+   "close_start": 1100
+  },
+  {
+   "k": 39,
+   "poi": "Zoori",
+   "osm": "r18952435",
+   "cat": "leisure",
+   "profit": 70,
+   "service": 120,
+   "open": 540,
+   "close_start": 960
+  }
+ ]
+}

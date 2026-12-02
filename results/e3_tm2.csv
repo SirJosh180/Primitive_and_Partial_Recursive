@@ -1,0 +1,2 @@
+states,machines,cap,halted,never_within_cap,max_halting_steps,max_Phi
+2,20736,10000,9784,10952,6,8
